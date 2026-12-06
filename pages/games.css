@@ -1,0 +1,275 @@
+.showcase-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.showcase-bar .back-btn {
+  margin: 0;
+}
+
+.showcase-content {
+  padding: clamp(14px, 4vw, 32px);
+}
+
+.showcase-heading h1 {
+  color: var(--phosphor);
+  font-size: clamp(24px, 5vw, 42px);
+  line-height: 1.05;
+  margin-bottom: 10px;
+}
+
+.showcase-heading p,
+.showcase-about p {
+  line-height: 1.55;
+  color: #e1d6ee;
+}
+
+.showcase-search {
+  margin: 24px 0 14px;
+}
+
+.showcase-search label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.showcase-search input {
+  width: min(100%, 330px);
+  background: var(--desktop);
+  border: 2px solid var(--rim);
+  border-color: var(--shadow) var(--rim) var(--rim) var(--shadow);
+  padding: 10px;
+  font: inherit;
+  color: inherit;
+}
+
+.showcase-search input:focus-visible,
+.showcase-about summary:focus-visible {
+  outline: 2px solid var(--phosphor);
+  outline-offset: 2px;
+}
+
+.showcase-card {
+  min-width: 0;
+  background: var(--panel);
+  border: 2px solid;
+  border-color: var(--rim) var(--shadow) var(--shadow) var(--rim);
+}
+
+.showcase-card a {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  color: inherit;
+  text-decoration: none;
+}
+
+.showcase-cover {
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  background: var(--desktop);
+}
+
+.showcase-cover img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.showcase-logo img {
+  object-fit: contain;
+  padding: 12px;
+}
+
+.showcase-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 14px;
+}
+
+.showcase-info p {
+  color: var(--highlight);
+  font-size: 13px;
+}
+
+.showcase-info h2 {
+  font-size: 17px;
+  overflow-wrap: anywhere;
+}
+
+.showcase-info span {
+  margin-top: auto;
+  padding-top: 4px;
+  color: var(--phosphor);
+  font-size: 13px;
+}
+
+.showcase-card:focus-within,
+.showcase-card:hover {
+  border-color: var(--phosphor);
+}
+
+.showcase-card a:is(:hover, :focus-visible) span {
+  text-decoration: underline;
+}
+
+.showcase-empty,
+.showcase-about {
+  margin-top: 20px;
+}
+
+.showcase-about summary {
+  cursor: pointer;
+  color: var(--highlight);
+}
+
+.showcase-about p {
+  margin-top: 10px;
+}
+
+/* Carrossel manual com um jogo central e duas prévias. */
+.showcase-carousel {
+  --cover-height: clamp(145px, 32vw, 300px);
+  position: relative;
+  margin-top: 20px;
+}
+
+.showcase-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr));
+  gap: 10px;
+}
+
+.is-interactive .showcase-grid {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 4fr) minmax(0, 1fr);
+  align-items: start;
+}
+
+.is-interactive .showcase-card[data-position="current"] {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.is-interactive .showcase-cover {
+  aspect-ratio: auto;
+  height: var(--cover-height);
+}
+
+.showcase-card[data-position="previous"],
+.showcase-card[data-position="next"] {
+  grid-row: 1;
+  overflow: hidden;
+  opacity: .6;
+}
+
+.showcase-card[data-position="previous"] { grid-column: 1; }
+.showcase-card[data-position="next"] { grid-column: 3; }
+
+.showcase-card:is([data-position="previous"], [data-position="next"]) .showcase-info {
+  display: none;
+}
+
+.showcase-card:is([data-position="previous"], [data-position="next"]) .showcase-cover {
+  width: 200%;
+}
+
+.showcase-card[data-position="previous"] .showcase-cover {
+  align-self: flex-end;
+}
+
+.showcase-controls button {
+  position: absolute;
+  z-index: 1;
+  top: calc(var(--cover-height) / 2);
+  transform: translateY(-50%);
+  width: clamp(32px, 7vw, 54px);
+  aspect-ratio: 1;
+  border: 3px solid #81728e;
+  border-radius: 50%;
+  background: linear-gradient(#514759, #241e2c);
+  box-shadow: 0 4px 0 #0e0a17, inset 0 2px 0 #ffffff32;
+  color: var(--phosphor);
+  font: bold clamp(17px, 4vw, 25px) "Courier New", monospace;
+  cursor: pointer;
+}
+
+#game-previous { left: 4px; }
+#game-next { right: 4px; }
+
+.showcase-controls button:hover {
+  background: #614481;
+}
+
+.showcase-controls button:active {
+  transform: translateY(calc(-50% + 3px));
+  box-shadow: 0 1px 0 #0e0a17;
+}
+
+.showcase-dots {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.showcase-dots[hidden] { display: none; }
+
+.showcase-dots button {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.showcase-dots button::before {
+  content: "";
+  width: 9px;
+  height: 9px;
+  border: 1px solid var(--highlight);
+  border-radius: 50%;
+  background: var(--panel);
+}
+
+.showcase-dots button[aria-current="true"]::before {
+  background: var(--phosphor);
+  box-shadow: 0 0 8px #b6f5b888;
+}
+
+.showcase-carousel button:focus-visible {
+  outline: 2px solid var(--phosphor);
+  outline-offset: 2px;
+}
+
+.showcase-status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.showcase-card:is([data-position="previous"], [data-position="next"]) .showcase-cover img {
+  object-fit: cover;
+  padding: 0;
+}
+
+@media (max-width: 520px) {
+  .showcase-controls button {
+    width: 44px;
+  }
+
+  #game-previous { left: 0; }
+  #game-next { right: 0; }
+}

@@ -1,0 +1,130 @@
+.designer-bar,
+.art-folder-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.designer-bar .back-btn,
+.art-folder-bar .back-btn {
+  margin: 0;
+}
+
+.designer-workspace {
+  padding: clamp(12px, 4vw, 32px);
+}
+
+.designer-intro {
+  max-width: 65ch;
+  margin-bottom: 24px;
+}
+
+.designer-intro h1 {
+  color: var(--phosphor);
+  font-size: clamp(28px, 5vw, 42px);
+  margin-bottom: 10px;
+}
+
+.designer-intro p {
+  line-height: 1.55;
+  margin-bottom: 8px;
+  color: #e1d6ee;
+}
+
+.art-folder,
+.art-viewer {
+  border: 3px solid;
+  border-color: var(--highlight) var(--shadow) var(--shadow) var(--highlight);
+  background: var(--panel);
+}
+
+.art-folder-bar {
+  padding: 8px 12px;
+  background: linear-gradient(90deg, #59368e, #33214e);
+}
+
+.art-folder-bar h2 {
+  font-size: 16px;
+}
+
+.art-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(8px, 2vw, 16px);
+  padding: clamp(8px, 2vw, 16px);
+}
+
+.art-file {
+  min-width: 0;
+  border: 2px solid;
+  border-color: var(--rim) var(--shadow) var(--shadow) var(--rim);
+  background: var(--screen);
+}
+
+.art-file:focus-within,
+.art-file:hover {
+  border-color: var(--phosphor);
+}
+
+.art-file a {
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  place-items: center;
+  aspect-ratio: 4 / 3;
+  padding: 6px;
+  background: repeating-linear-gradient(0deg, #08050e30 0 1px, transparent 1px 4px), var(--desktop);
+  cursor: zoom-in;
+}
+
+.art-file img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: contain;
+}
+
+.art-file figcaption {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px;
+  color: var(--highlight);
+}
+
+.art-viewer {
+  margin: auto;
+  color: inherit;
+  max-width: calc(100vw - 24px);
+  max-height: calc(100dvh - 24px);
+}
+
+.art-viewer::backdrop {
+  background: #0e0a17dc;
+}
+
+.art-viewer img {
+  display: block;
+  max-width: min(850px, calc(100vw - 30px));
+  max-height: calc(100dvh - 105px);
+  object-fit: contain;
+  margin: auto;
+}
+
+.art-viewer button {
+  font: inherit;
+  cursor: pointer;
+}
+
+.art-viewer button:focus-visible {
+  outline: 2px solid var(--phosphor);
+  outline-offset: 2px;
+}
+
+@media (max-width: 520px) {
+  .art-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

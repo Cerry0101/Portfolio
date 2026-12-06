@@ -1,0 +1,137 @@
+.teacher-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.teacher-bar .back-btn {
+  margin: 0;
+}
+
+.teacher-workspace {
+  padding: clamp(14px, 4vw, 32px);
+}
+
+.teacher-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 180px) minmax(0, 1fr);
+  gap: clamp(14px, 4vw, 30px);
+  align-items: center;
+  margin-bottom: 26px;
+}
+
+.teacher-photo,
+.teacher-highlight {
+  background: var(--panel);
+  border: 2px solid;
+  border-color: var(--rim) var(--shadow) var(--shadow) var(--rim);
+}
+
+.teacher-photo {
+  width: 100%;
+  max-width: 180px;
+}
+
+.teacher-portrait {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.teacher-portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.teacher-flame {
+  position: absolute;
+  top: 2%;
+  left: 39%;
+  width: 41%;
+  height: 22%;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 20% 37% at 47% 45%, #ffe58b 0%, transparent 100%),
+    radial-gradient(ellipse 19% 32% at 75% 65%, #ffc45c 0%, transparent 100%),
+    radial-gradient(ellipse 22% 22% at 24% 77%, #ff994b 0%, transparent 100%);
+  mix-blend-mode: screen;
+  opacity: .18;
+  animation: teacher-flicker 3.2s ease-in-out infinite alternate;
+}
+
+@keyframes teacher-flicker {
+  0%, 100% { opacity: .13; transform: translateY(1px) scaleY(.96); }
+  38% { opacity: .32; transform: translateY(-3px) scaleY(1.05); }
+  71% { opacity: .21; transform: translateY(-1px) scaleY(1.01); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .teacher-flame { animation: none; }
+}
+
+.teacher-photo figcaption {
+  padding: 8px;
+  color: var(--highlight);
+  font-size: 13px;
+}
+
+.teacher-intro h1 {
+  font-size: clamp(28px, 5vw, 42px);
+  color: var(--phosphor);
+  margin-bottom: 10px;
+}
+
+.teacher-workspace p {
+  color: #e1d6ee;
+  line-height: 1.55;
+}
+
+.teacher-highlights {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.teacher-highlight {
+  padding: clamp(10px, 3vw, 18px);
+}
+
+.teacher-highlight h3 {
+  color: var(--highlight);
+  margin-bottom: 8px;
+}
+
+.teacher-highlight strong {
+  color: var(--phosphor);
+}
+
+.teacher-evidence {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.teacher-evidence img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: 96px;
+  object-fit: contain;
+  border: 1px solid var(--rim);
+}
+
+@media (max-width: 640px) {
+  .teacher-hero,
+  .teacher-highlights {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .teacher-photo {
+    justify-self: center;
+  }
+}

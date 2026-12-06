@@ -2,84 +2,57 @@
 <html lang="pt-br">
 <head>
   <meta charset="UTF-8">
-  <title>Trabalho como Desenvolvedora Web</title>
-
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dev Web | Marcelle.exe</title>
   <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="dev.css">
 </head>
-
 <body>
+  <main class="container">
+    <header class="header dev-bar">
+      <span class="window-title">▣ Marcelle.exe / Dev Web</span>
+      <a href="../index.html" class="back-btn">← Voltar</a>
+    </header>
 
-  <div class="container">
+    <div class="dev-workspace">
+      <header class="dev-intro">
+        <h1>Desenvolvimento Web</h1>
+        <p>Desenvolvo sites e sistemas web, inclusive em projetos freelance.</p>
+        <p class="dev-experience">Atuei por três anos em sistemas de <strong>segurança pública do Pará</strong> e desenvolvi <strong>sites institucionais na UFRA</strong>.</p>
+      </header>
 
-    <!-- HEADER -->
-    <div class="header">
-      <a href="../index.html" class="back-btn">⬅ Voltar</a>
-      <h1>Sites Desenvolvidos</h1>
-    </div>
-    <div class="games-section">
-      <h2>Desenvolvimento Web</h2>
-          <p>
-              Também atuo com desenvolvimento web, utilizando tecnologias como 
-              <strong>React</strong>, <strong>React Native</strong>, <strong>JavaScript</strong>, 
-              <strong>PHP</strong>, <strong>C#</strong>, <strong>SQL</strong>, além de 
-              <strong>HTML</strong>, <strong>CSS</strong> e frameworks como 
-              <strong>Bootstrap</strong>.
-          </p>
-
-          <p>
-              Tenho experiência com CMS como <strong>WordPress</strong>, 
-              <strong>Drupal</strong> e <strong>Joomla</strong>, desenvolvendo desde 
-              sites institucionais até sistemas mais estruturados.
-          </p>
-
-          <p>
-              Atuei por 3 anos na área pública, colaborando com o desenvolvimento 
-              e manutenção de diversos sistemas na área de segurança do Estado do Pará, 
-              o que me proporcionou uma vivência prática com aplicações reais e de grande responsabilidade.
-          </p>
-
-          <p>
-              Além disso, também desenvolvi sites institucionais durante minha experiência 
-              como estagiária na UFRA, e realizei projetos freelance, ampliando minha capacidade 
-              de adaptação a diferentes demandas e clientes.
-          </p>
-
-          <p>
-              Meu foco no desenvolvimento web é criar soluções funcionais, organizadas e eficientes, 
-              sempre buscando unir prática, usabilidade e performance em cada projeto.
-          </p>
-      <!-- CARDS -->
-      <p>Exemplos de alguns sistemas: </p>
-      <div class="site-card">  
-    
-        <div class="site-thumb">
-            <img src="https://image.thum.io/get/https://seudosite.com" alt="Preview do site">
+      <section aria-labelledby="dev-projects">
+        <h2 id="dev-projects">Projetos recentes</h2>
+        <div class="dev-grid">
+          <article class="dev-project dev-project-featured">
+            <img class="dev-preview" src="../assets/dev/powerlifting.png" alt="Logo do Campeonato Paraense de Powerlifting">
+            <time datetime="2026-10">out. 2026</time>
+            <h3>Powerlifting do Pará</h3>
+            <p>Consulta de atletas e tentativas do 4º Campeonato Paraense de Powerlifting.</p>
+            <a class="back-btn" href="https://cerry0101.github.io/campeonato-paraense-powerlifting/" target="_blank" rel="noopener" aria-label="Abrir o site de Powerlifting do Pará">Abrir site ↗</a>
+          </article>
+          <article class="dev-project dev-project-featured">
+            <img class="dev-preview" src="../assets/dev/arcade.png" alt="Logo do Arcade da Escola">
+            <time datetime="2026-06">jun. 2026</time>
+            <h3>Arcade da Escola</h3>
+            <p>Vitrine dos jogos dos meus alunos, com busca por título ou autoria e destaques do semestre.</p>
+            <a class="back-btn" href="https://cerry0101.github.io/StudentGames/" target="_blank" rel="noopener" aria-label="Abrir o site de Arcade da Escola">Abrir site ↗</a>
+          </article>
         </div>
+      </section>
 
-        <div class="site-info">
-            <h3>Nome do Projeto</h3>
+      <details class="dev-stack">
+        <summary>Tecnologias e ferramentas</summary>
+        <p>React, React Native, JavaScript, PHP, C#, SQL, HTML, CSS, Bootstrap, WordPress, Drupal e Joomla.</p>
+      </details>
 
-            <a href="https://seudosite.com" target="_blank">
-                Acessar Site
-            </a>
-        </div>
-
-    </div><br>
-    <div>
-      <p>Para mais: </p>
-      <a href="https://www.linkedin.com/in/marcelle-lima-a61384190/" target="_blank" class="instagram-btn">
-        LinkedIn
-      </a>
+      <div class="dev-profiles">
+        <p>Para mais informações, acesse meu <a href="https://www.linkedin.com/in/marcelle-lima-a61384190/" target="_blank" rel="noopener">LinkedIn ↗</a>.</p>
+        <a class="back-btn" href="https://github.com/Cerry0101" target="_blank" rel="noopener">Meu GitHub ↗</a>
+      </div>
     </div>
 
-  </div>
-     
-    <!-- FOOTER -->
-    <div class="footer">
-      <p>© Marcelle.exe</p>
-    </div>
-
-  </div>
-
+    <footer class="footer">© Marcelle.exe</footer>
+  </main>
 </body>
 </html>

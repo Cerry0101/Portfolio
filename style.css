@@ -85,23 +85,6 @@ font-size:24px;
   box-sizing: border-box;
 }
 
-.skills p{
-padding:8px;
-border-bottom:1px solid rgba(255,255,255,0.2);
-cursor:pointer;
-transition:0.2s;
-}
-
-.skills p:last-child{
-border:none;
-}
-
-.skills p:hover{
-background:white;
-color:black;
-transform:translateX(5px);
-}
-
 /* TOOLS */
 .tools{
 border-top:2px solid #888;
@@ -208,10 +191,6 @@ opacity:0.6;
   .stat{
     font-size:14px;
     padding:10px;
-  }
-
-  .skills p{
-    font-size:14px;
   }
 
   .icons{
@@ -780,4 +759,248 @@ body {
 
 .site-info a:hover{
     transform: scale(1.04);
+}
+
+/* Monitor e janelas do Marcelle.exe */
+:root {
+  --desktop: #161023;
+  --screen: #20182e;
+  --panel: #2a2139;
+  --rim: #8d7da5;
+  --shadow: #0e0a17;
+  --highlight: #c0a9e1;
+  --phosphor: #b6f5b8;
+}
+
+body {
+  min-height: 100vh;
+  padding: clamp(14px, 4vw, 52px);
+  background:
+    repeating-linear-gradient(0deg, #08050e35 0 1px, transparent 1px 4px),
+    radial-gradient(ellipse at top, #3b2c50, var(--desktop) 70%);
+  color: #f5eef9;
+  font-family: "Courier New", monospace;
+}
+
+.container,
+.game-container {
+  width: 100%;
+  max-width: 1000px;
+  min-width: 0;
+  margin: 0;
+  align-self: flex-start;
+  background: var(--screen);
+  border: 6px solid var(--rim);
+  border-color: var(--highlight) #534563 #534563 var(--highlight);
+  box-shadow: 0 0 0 2px var(--shadow), 8px 8px 0 #0b0815aa;
+}
+
+.header,
+.game-header {
+  padding: 10px 14px;
+  background: linear-gradient(90deg, #59368e, #33214e);
+  border-bottom: 2px solid var(--shadow);
+}
+
+.game-container {
+  padding: clamp(12px, 3vw, 28px);
+}
+
+.game-header {
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.game-header h1 {
+  font-size: clamp(20px, 4vw, 30px);
+  text-shadow: none;
+}
+
+.window-title {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.desktop-name {
+  padding: 18px 18px 0;
+  font-size: clamp(24px, 4vw, 36px);
+  color: var(--phosphor);
+  text-shadow: 0 0 12px #a7efad55;
+}
+
+.desktop .main {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.55fr) minmax(0, 1.4fr);
+  padding: 18px;
+}
+
+.character {
+  border: 3px solid;
+  border-color: var(--shadow) var(--rim) var(--rim) var(--shadow);
+  background: var(--desktop);
+  min-width: 0;
+}
+
+.character img {
+  object-position: center 35%;
+}
+
+.stats {
+  display: grid;
+  gap: 4px;
+}
+
+.stat {
+  gap: 8px;
+  padding: 10px;
+  background: #172a22;
+  border: 1px solid #527558;
+  font-size: 14px;
+}
+
+.stat span {
+  min-width: 7ch;
+  color: var(--phosphor);
+}
+
+.skills {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+  padding: 6px;
+  background: #171126;
+  border: 1px solid var(--rim);
+}
+
+.skills a,
+.back-btn,
+.btn-play,
+.btn-power,
+.game-btn,
+.btn-instagram,
+.instagram-btn,
+.site-info a {
+  background: #453454;
+  border: 2px solid;
+  border-color: var(--highlight) var(--shadow) var(--shadow) var(--highlight);
+  border-radius: 0;
+  color: #fff;
+  text-decoration: none;
+  box-shadow: none;
+}
+
+.skills a {
+  display: grid;
+  place-items: center;
+  min-height: 54px;
+  padding: 6px 4px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.skills a:hover,
+.back-btn:hover,
+.btn-play:hover,
+.btn-power:hover,
+.game-btn:hover,
+.btn-instagram:hover,
+.instagram-btn:hover,
+.site-info a:hover {
+  background: #614481;
+  color: #fff;
+  transform: none;
+  box-shadow: none;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--phosphor);
+  outline-offset: 2px;
+}
+
+.tools,
+.contact {
+  background: var(--panel);
+  border-top: 1px solid var(--rim);
+  line-height: 1.55;
+}
+
+.tools h2,
+.contact h2 {
+  color: var(--phosphor);
+  font-size: 18px;
+}
+
+.icons {
+  flex-wrap: wrap;
+  gap: 8px 16px;
+}
+
+.icons a {
+  overflow-wrap: anywhere;
+}
+
+.icons a:hover {
+  text-decoration: underline;
+  color: var(--phosphor);
+}
+
+.footer {
+  margin-top: 0;
+  background: var(--desktop);
+  border-top: 1px solid var(--rim);
+  color: #ddd3e9;
+  opacity: 1;
+}
+
+.footer::before {
+  content: "";
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-right: 8px;
+  background: var(--phosphor);
+  box-shadow: 0 0 7px #b6f5b890;
+}
+
+.game-card,
+.power-card,
+.power-section,
+.main_professora,
+.site-card,
+.game-left,
+.game-img,
+.game-img-mob,
+.designer-gallery img {
+  border: 1px solid var(--rim);
+  border-radius: 0;
+}
+
+.game-left,
+.site-card {
+  background: var(--panel);
+  box-shadow: none;
+}
+
+.game-card img,
+.game-left img {
+  border-radius: 0;
+}
+
+@media (max-width: 768px) {
+  .desktop .main {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .main_professora,
+  .designer-section {
+    flex-direction: column;
+  }
+
+  .main_professora .professora-img {
+    width: 300px;
+    transform: scale(.8);
+  }
+
+  .site-card {
+    max-width: 100%;
+  }
 }

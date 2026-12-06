@@ -2,58 +2,67 @@
 <html lang="pt-br">
 <head>
   <meta charset="UTF-8">
-  <title>Professora</title>
-
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Professora | Marcelle.exe</title>
   <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="professora.css">
 </head>
-
 <body>
+  <main class="container">
+    <header class="header teacher-bar">
+      <span class="window-title">▣ Marcelle.exe / Professora</span>
+      <a href="../index.html" class="back-btn">← Voltar</a>
+    </header>
 
-  <div class="container">
-
-    <!-- HEADER -->
-    <div class="header">
-      <a href="../index.html" class="back-btn">⬅ Voltar</a>
-      <h1>👩‍🏫 Professora</h1>
-    </div>
-
-    <!-- CONTEÚDO -->
-    <div class="main_professora">
-
-      <div class="teacher-area">
-
-        <div class="professora-img">
-          <img src="../assets/professora.jpg" alt="Professora">
-
-          <!-- Pupilas -->
-          <div class="pupila" id="p1"></div>
-          <div class="pupila" id="p2"></div>
+    <div class="teacher-workspace">
+      <header class="teacher-hero">
+        <figure class="teacher-photo">
+          <div class="teacher-portrait">
+            <img src="../assets/ensino/marcelle-raiva.jpg" alt="Marcelle fantasiada de Raiva na Happy Belém">
+            <span class="teacher-flame" aria-hidden="true"></span>
+          </div>
+          <figcaption>Marcelle na Happy Belém, em modo Raiva 🔥</figcaption>
+        </figure>
+        <div class="teacher-intro">
+          <h1>Professora</h1>
+          <p>Ensino programação, tecnologia e desenvolvimento de jogos. Na Happy Belém, ajudo alunos a transformar suas ideias em projetos próprios.</p>
         </div>
+      </header>
 
-      </div>
-
-      <div class="teacher-info">
-        <h2>Sobre</h2>
-
-        <p>Sou professora de tecnologia e programação com foco em aprendizado prático e criativo. Ensino desde desenvolvimento de aplicativos com Python (Kivy/KivyMD), Thunkable e React Native, até design 2D e 3D com Krita e Blender, além de animação digital.</p>
-
-        <p>Minha maior especialidade é o desenvolvimento de jogos, onde trabalho com ferramentas como Unity, Construct 3, Flowlab, Scratch, Roblox e Minecraft Education, ajudando os alunos a transformarem ideias em projetos reais.</p>
-
-        <p>Já tive experiências com diferentes públicos — desde jovens de 10 a 18 anos (meu foco principal), até idosos aprendendo o básico de tecnologia, além de atuar com ensino voluntário de lógica de programação para calouros na universidade.</p>
-
-        <p>Minhas aulas são guiadas pela prática, porque acredito que é fazendo que se aprende de verdade. Meu objetivo é simples: ajudar cada aluno a tirar suas ideias do papel, desenvolver seus próprios projetos e aprender programação de forma mais leve e acessível do que foi na minha época.</p>
-      </div>
-
+      <section aria-labelledby="teacher-highlights">
+        <h2 id="teacher-highlights">Destaques na Happy Belém</h2>
+        <div class="teacher-highlights">
+          <article class="teacher-highlight">
+            <h3>🥇 Professores que Transformam um Jeito de Aprender</h3>
+            <p>Conquistei o <strong>1º lugar</strong> com o <strong>Programadores de Elite</strong>, turma que criei em 2026 a partir da escuta dos alunos. Como mentora, incentivei a autonomia e a colaboração nos projetos autorais. Também apresentei o trabalho ao CEO da Happy.</p>
+            <div class="teacher-evidence">
+              <a href="../assets/ensino/professores-que-transformam.png"><img src="../assets/ensino/professores-que-transformam.png" alt="Card da Happy anunciando o primeiro lugar de Marcelle" loading="lazy"></a>
+              <a href="../assets/ensino/programadores-de-elite.jpg"><img src="../assets/ensino/programadores-de-elite.jpg" alt="Turma Programadores de Elite com a equipe da Happy" loading="lazy"></a>
+            </div>
+          </article>
+          <article class="teacher-highlight">
+            <h3>🏆 Ideathon Happy 2026</h3>
+            <p>Orientei dois alunos que conquistaram o <strong>1º lugar nacional nas categorias Kids e Teens</strong>. A jornada passou por vitórias nas etapas local, regional e nacional, com projetos sobre o uso responsável da IA no esporte.</p>
+            <div class="teacher-evidence">
+              <a href="../assets/ensino/ideathon-2026.png"><img src="../assets/ensino/ideathon-2026.png" alt="Card do Ideathon com os primeiros lugares nacionais nas categorias Kids e Teens" loading="lazy"></a>
+            </div>
+          </article>
+          <article class="teacher-highlight">
+            <h3>🏅 Quatro pódios consecutivos</h3>
+            <p>Contribuí para a Happy Belém alcançar <strong>quatro pódios seguidos</strong> como melhor franquia, com <strong>dois primeiros lugares</strong>.</p>
+          </article>
+          <article class="teacher-highlight">
+            <h3>🎮 Happy Game Experience</h3>
+            <p>Projeto pessoal que desenvolvo há mais de três anos. O workshop <strong>Universitários em Ação</strong> chegou à terceira edição e apresenta o desenvolvimento de jogos aos calouros de Sistemas de Informação e Licenciatura em Computação da UFRA.</p>
+            <div class="teacher-evidence">
+              <a href="../assets/ensino/happy-game-experience.jpg"><img src="../assets/ensino/happy-game-experience.jpg" alt="Participantes do workshop de jogos reunidos no laboratório" loading="lazy"></a>
+            </div>
+          </article>
+        </div>
+      </section>
     </div>
 
-    <!-- FOOTER -->
-    <div class="footer">
-      <p>© Marcelle.exe</p>
-    </div>
-
-  </div>
-
-  <script src="../script.js"></script>
-
+    <footer class="footer">© Marcelle.exe</footer>
+  </main>
 </body>
 </html>

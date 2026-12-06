@@ -2,85 +2,121 @@
 <html lang="pt-br">
 <head>
   <meta charset="UTF-8">
-  <title>Trabalho como Desenvolvedora de Games</title>
-
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Games | Marcelle.exe</title>
   <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="games.css">
+  <script src="games.js" defer></script>
 </head>
-
 <body>
+  <main class="container games-showcase">
+    <header class="header showcase-bar">
+      <span class="window-title">▣ Marcelle.exe / Games</span>
+      <a href="../index.html" class="back-btn">← Voltar</a>
+    </header>
 
-  <div class="container">
+    <div class="showcase-content">
+      <header class="showcase-heading">
+        <h1>Jogos desenvolvidos</h1>
+        <p>Desenvolvo jogos com foco em mecânicas, criatividade e experiência do jogador.</p>
+      </header>
 
-    <!-- HEADER -->
-    <div class="header">
-      <a href="../index.html" class="back-btn">⬅ Voltar</a>
-      <h1>Jogos Desenvolvidos</h1>
+      <div class="showcase-search" hidden>
+        <label for="game-search">Buscar jogos</label>
+        <input type="search" id="game-search" placeholder="Nome ou ferramenta" aria-controls="game-catalog">
+      </div>
+
+      <section class="showcase-carousel" aria-label="Carrossel de jogos">
+        <div class="showcase-controls" hidden>
+          <button id="game-previous" type="button" aria-controls="game-catalog" aria-label="Jogo anterior">◀</button>
+          <button id="game-next" type="button" aria-controls="game-catalog" aria-label="Próximo jogo">▶</button>
+        </div>
+        <div class="showcase-grid" id="game-catalog">
+          <article class="showcase-card">
+            <a href="games/guardioesDaAmazonia.html" target="_blank" rel="noopener">
+              <div class="showcase-cover">
+                <img src="../assets/games/img1.webp" alt="">
+              </div>
+              <div class="showcase-info">
+                <p>Unity</p>
+                <h2>Guardiões da Amazônia</h2>
+                <span>Ver projeto ↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="showcase-card">
+            <a href="games/ecoClick.html" target="_blank" rel="noopener">
+              <div class="showcase-cover">
+                <img src="../assets/games/eco_inicio.png" alt="" loading="lazy">
+              </div>
+              <div class="showcase-info">
+                <p>Construct 3</p>
+                <h2>EcoClick</h2>
+                <span>Ver projeto ↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="showcase-card">
+            <a href="games/FlowlabRobson.html" target="_blank" rel="noopener">
+              <div class="showcase-cover">
+                <img src="../assets/games/img1_flowlab.png" alt="" loading="lazy">
+              </div>
+              <div class="showcase-info">
+                <p>Flowlab</p>
+                <h2>As aventuras de Robson</h2>
+                <span>Ver projeto ↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="showcase-card">
+            <a href="games/tcc.html" target="_blank" rel="noopener">
+              <div class="showcase-cover showcase-logo">
+                <img src="../assets/games/logo_ecoexploradores.png" alt="" loading="lazy">
+              </div>
+              <div class="showcase-info">
+                <p>RPG Maker MV</p>
+                <h2>Eco exploradores</h2>
+                <span>Ver projeto ↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="showcase-card">
+            <a href="https://scratch.mit.edu/users/marcelle0101/" target="_blank" rel="noopener">
+              <div class="showcase-cover showcase-logo">
+                <img src="../assets/games/scratch_logo.png" alt="" loading="lazy">
+              </div>
+              <div class="showcase-info">
+                <p>Scratch</p>
+                <h2>Scratch</h2>
+                <span>Ver perfil ↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="showcase-card">
+            <a href="games/gamemaker.html" target="_blank" rel="noopener">
+              <div class="showcase-cover showcase-logo">
+                <img src="../assets/games/logo_gm.png" alt="" loading="lazy">
+              </div>
+              <div class="showcase-info">
+                <p>GameMaker</p>
+                <h2>GM</h2>
+                <span>Ver projeto ↗</span>
+              </div>
+            </a>
+          </article>
+        </div>
+        <div class="showcase-dots" role="group" aria-label="Selecionar jogo" hidden></div>
+        <p class="showcase-status" role="status"></p>
+      </section>
+      <p class="showcase-empty" role="status" hidden>Nenhum projeto encontrado.</p>
+
+      <details class="showcase-about">
+        <summary>Sobre meu trabalho com jogos</summary>
+        <p>Uma das minhas principais atuações é o desenvolvimento de jogos, utilizando ferramentas como <strong>Construct 3</strong>, <strong>Flowlab</strong>, <strong>Unity</strong>, <strong>Roblox</strong>, <strong>Scratch</strong> e <strong>RPG Maker (MZ &amp; MV)</strong>. Busco transformar ideias em projetos jogáveis e envolventes.</p>
+      </details>
     </div>
 
-   <div class="games-section">
-    <h2>Games</h2>
-
-    <p>
-      Uma das minhas principais atuações é o desenvolvimento de jogos, utilizando ferramentas como 
-      <strong>Construct 3</strong>, <strong>Flowlab</strong>, <strong>Unity</strong>, 
-      <strong>Roblox</strong>, <strong>Scratch</strong> e 
-      <strong>RPG Maker (MZ & MV)</strong>.
-    </p>
-
-    <p>
-      Desenvolvo jogos com foco em mecânicas, criatividade e experiência do jogador, 
-      sempre buscando transformar ideias em projetos jogáveis e envolventes.
-    </p>
-
-    <!-- CARDS -->
-    <div class="games-grid">
-
-      <div class="game-card">
-
-        <img src="../assets/games/logo.webp" alt="Jogo 1">
-        <h3>Guardiões da Amazônia</h3>
-        <a href="../pages/games/guardioesDaAmazonia.html" target="_blank" class="btn-play">▶ Ver</a>
-      </div>
-
-      <div class="game-card">
-        <img src="../assets/games/logo.png" alt="Jogo 2">
-        <h3>EcoClick</h3>
-        <a href="../pages/games/ecoClick.html" target="_blank" class="btn-play">▶ Ver</a>
-      </div>
-
-      <div class="game-card">
-        <img src="../assets/games/logo_flowlab.png" alt="Jogo 3">
-        <h3>As aventuras de Robson</h3>
-        <a href="../pages/games/FlowlabRobson.html" target="_blank" class="btn-play">▶ Ver</a>
-      </div>
-
-      <div class="game-card">
-        <img src="../assets/games/logo_ecoexploradores.png" alt="Jogo 4">
-        <h3>Eco exploradores</h3>
-        <a href="../pages/games/tcc.html" target="_blank" class="btn-play">▶ Ver</a>
-      </div>
-      
-    </div>
-    <div class="games-grid">
-      <div class="game-card">
-        <img src="../assets/games/scratch_logo.png" alt="Jogo 5">
-        <h3>Scratch</h3>
-        <a href="https://scratch.mit.edu/users/marcelle0101/" target="_blank" class="btn-play">▶ Ver</a>
-      </div>
-      <div class="game-card">
-        <img src="../assets/games/logo_gm.png" alt="Jogo 5">
-        <h3>GM</h3>
-        <a href="../pages/games/gamemaker.html" target="_blank" class="btn-play">▶ Ver</a>
-      </div>
-    </div>
-  </div> 
-
-    <!-- FOOTER -->
-    <div class="footer">
-      <p>© Marcelle.exe</p>
-    </div>
-
-  </div>
-
+    <footer class="footer">© Marcelle.exe</footer>
+  </main>
 </body>
 </html>

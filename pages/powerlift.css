@@ -1,0 +1,136 @@
+.power-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.power-bar .back-btn {
+  margin: 0;
+}
+
+.power-workspace {
+  padding: clamp(14px, 4vw, 32px);
+}
+
+.power-intro {
+  max-width: 64ch;
+  margin-bottom: 24px;
+}
+
+.power-intro h1 {
+  color: var(--phosphor);
+  font-size: clamp(28px, 5vw, 42px);
+  margin-bottom: 8px;
+}
+
+.power-intro p {
+  color: #e1d6ee;
+  line-height: 1.55;
+}
+
+.power-workspace h2 {
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.power-results,
+.power-photos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.power-result,
+.power-photos figure {
+  min-width: 0;
+  border: 2px solid;
+  border-color: var(--rim) var(--shadow) var(--shadow) var(--rim);
+  background: var(--panel);
+}
+
+.power-result {
+  padding: clamp(10px, 3vw, 18px);
+}
+
+.power-result h3 {
+  color: var(--highlight);
+  margin-bottom: 10px;
+}
+
+.power-result dl > div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 8px;
+  padding: 7px 0;
+  border-bottom: 1px solid #ffffff20;
+}
+
+.power-result dd {
+  white-space: nowrap;
+  text-align: right;
+}
+
+.power-result .power-total {
+  color: var(--phosphor);
+  font-weight: bold;
+}
+
+.power-result a {
+  display: inline-block;
+  margin-top: 10px;
+  color: var(--highlight);
+}
+
+.power-photos {
+  margin-top: 20px;
+}
+
+.power-photos img {
+  display: block;
+  width: 100%;
+  height: clamp(145px, 32vw, 300px);
+  object-fit: contain;
+  background: var(--desktop);
+}
+
+.power-photos figcaption {
+  padding: 8px;
+  color: var(--highlight);
+  font-size: 13px;
+}
+
+@media (max-width: 590px) {
+  .power-results {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.power-medal {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.power-bronze { color: #f1b996; }
+.power-gold { color: #ffe18b; }
+
+.power-medal-years {
+  font-size: 11px;
+  font-weight: normal;
+  white-space: nowrap;
+}
+
+.power-reflection {
+  margin-top: 20px;
+  padding: 12px 16px;
+  border-left: 3px solid var(--phosphor);
+  background: var(--panel);
+  color: var(--phosphor);
+  line-height: 1.55;
+}
